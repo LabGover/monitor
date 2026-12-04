@@ -131,22 +131,22 @@
     "url": "https://labgover.com.br",
     "icon": "https://icons.duckduckgo.com/ip3/labgover.com.br.ico",
     "slug": "website-laboratorio",
-    "status": "down",
+    "status": "up",
     "uptime": "99.93%",
-    "uptimeDay": "94.91%",
-    "uptimeWeek": "99.27%",
-    "uptimeMonth": "99.83%",
+    "uptimeDay": "94.36%",
+    "uptimeWeek": "99.19%",
+    "uptimeMonth": "99.81%",
     "uptimeYear": "99.90%",
-    "time": 710,
-    "timeDay": 449,
-    "timeWeek": 611,
-    "timeMonth": 608,
-    "timeYear": 707,
+    "time": 714,
+    "timeDay": 718,
+    "timeWeek": 753,
+    "timeMonth": 662,
+    "timeYear": 712,
     "dailyMinutesDown": {
       "2026-03-25": 51,
       "2026-08-01": 63,
       "2026-11-03": 339,
-      "2026-12-04": 73
+      "2026-12-04": 81
     }
   },
   {
