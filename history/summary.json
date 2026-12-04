@@ -39,7 +39,7 @@
     "time": 744,
     "timeDay": 726,
     "timeWeek": 584,
-    "timeMonth": 535,
+    "timeMonth": 534,
     "timeYear": 601,
     "dailyMinutesDown": {
       "2026-03-06": 34
@@ -77,7 +77,7 @@
     "time": 482,
     "timeDay": 186,
     "timeWeek": 433,
-    "timeMonth": 495,
+    "timeMonth": 488,
     "timeYear": 515,
     "dailyMinutesDown": {
       "2026-02-11": 180
@@ -117,7 +117,7 @@
     "time": 386,
     "timeDay": 162,
     "timeWeek": 264,
-    "timeMonth": 303,
+    "timeMonth": 302,
     "timeYear": 397,
     "dailyMinutesDown": {
       "2026-01-07": 64,
@@ -131,21 +131,22 @@
     "url": "https://labgover.com.br",
     "icon": "https://icons.duckduckgo.com/ip3/labgover.com.br.ico",
     "slug": "website-laboratorio",
-    "status": "up",
+    "status": "down",
     "uptime": "99.94%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.91%",
-    "time": 712,
+    "time": 713,
     "timeDay": 356,
     "timeWeek": 720,
-    "timeMonth": 641,
+    "timeMonth": 637,
     "timeYear": 711,
     "dailyMinutesDown": {
       "2026-03-25": 51,
       "2026-08-01": 63,
-      "2026-11-03": 339
+      "2026-11-03": 339,
+      "2026-12-04": 0
     }
   },
   {
@@ -162,7 +163,7 @@
     "time": 539,
     "timeDay": 406,
     "timeWeek": 455,
-    "timeMonth": 473,
+    "timeMonth": 474,
     "timeYear": 569,
     "dailyMinutesDown": {
       "2026-01-27": 17,
@@ -226,7 +227,7 @@
     "time": 905,
     "timeDay": 631,
     "timeWeek": 830,
-    "timeMonth": 900,
+    "timeMonth": 897,
     "timeYear": 973,
     "dailyMinutesDown": {
       "2025-12-19": 58,
@@ -244,7 +245,7 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.12%",
+    "uptimeYear": "99.13%",
     "time": 512,
     "timeDay": 329,
     "timeWeek": 427,
@@ -273,7 +274,7 @@
     "time": 760,
     "timeDay": 785,
     "timeWeek": 573,
-    "timeMonth": 529,
+    "timeMonth": 527,
     "timeYear": 544,
     "dailyMinutesDown": {
       "2025-12-19": 57,
@@ -294,7 +295,7 @@
     "time": 622,
     "timeDay": 658,
     "timeWeek": 568,
-    "timeMonth": 510,
+    "timeMonth": 509,
     "timeYear": 516,
     "dailyMinutesDown": {}
   },
@@ -312,7 +313,7 @@
     "time": 501,
     "timeDay": 221,
     "timeWeek": 340,
-    "timeMonth": 392,
+    "timeMonth": 390,
     "timeYear": 522,
     "dailyMinutesDown": {}
   },
@@ -330,7 +331,7 @@
     "time": 438,
     "timeDay": 150,
     "timeWeek": 357,
-    "timeMonth": 382,
+    "timeMonth": 372,
     "timeYear": 433,
     "dailyMinutesDown": {}
   },
@@ -348,7 +349,7 @@
     "time": 180,
     "timeDay": 46,
     "timeWeek": 132,
-    "timeMonth": 145,
+    "timeMonth": 141,
     "timeYear": 168,
     "dailyMinutesDown": {}
   }
