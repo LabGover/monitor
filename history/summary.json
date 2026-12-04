@@ -98,7 +98,7 @@
     "timeDay": 341,
     "timeWeek": 611,
     "timeMonth": 507,
-    "timeYear": 462,
+    "timeYear": 463,
     "dailyMinutesDown": {
       "2025-12-19": 58
     }
@@ -131,22 +131,22 @@
     "url": "https://labgover.com.br",
     "icon": "https://icons.duckduckgo.com/ip3/labgover.com.br.ico",
     "slug": "website-laboratorio",
-    "status": "down",
+    "status": "up",
     "uptime": "99.93%",
-    "uptimeDay": "94.91%",
-    "uptimeWeek": "99.27%",
-    "uptimeMonth": "99.83%",
+    "uptimeDay": "94.50%",
+    "uptimeWeek": "99.21%",
+    "uptimeMonth": "99.82%",
     "uptimeYear": "99.90%",
     "time": 715,
-    "timeDay": 770,
-    "timeWeek": 753,
-    "timeMonth": 662,
+    "timeDay": 746,
+    "timeWeek": 742,
+    "timeMonth": 660,
     "timeYear": 712,
     "dailyMinutesDown": {
       "2026-03-25": 51,
       "2026-08-01": 63,
       "2026-11-03": 339,
-      "2026-12-04": 73
+      "2026-12-04": 79
     }
   },
   {
@@ -164,7 +164,7 @@
     "timeDay": 354,
     "timeWeek": 443,
     "timeMonth": 468,
-    "timeYear": 568,
+    "timeYear": 569,
     "dailyMinutesDown": {
       "2026-01-27": 17,
       "2026-03-19": 40,
@@ -202,7 +202,7 @@
     "timeDay": 334,
     "timeWeek": 415,
     "timeMonth": 450,
-    "timeYear": 547,
+    "timeYear": 548,
     "dailyMinutesDown": {
       "2026-01-27": 16,
       "2026-03-19": 39,
@@ -228,7 +228,7 @@
     "timeDay": 606,
     "timeWeek": 781,
     "timeMonth": 887,
-    "timeYear": 973,
+    "timeYear": 974,
     "dailyMinutesDown": {
       "2025-12-19": 58,
       "2026-01-27": 15,
@@ -314,7 +314,7 @@
     "timeDay": 195,
     "timeWeek": 308,
     "timeMonth": 383,
-    "timeYear": 521,
+    "timeYear": 522,
     "dailyMinutesDown": {}
   },
   {
@@ -332,7 +332,7 @@
     "timeDay": 141,
     "timeWeek": 317,
     "timeMonth": 364,
-    "timeYear": 432,
+    "timeYear": 433,
     "dailyMinutesDown": {}
   },
   {
