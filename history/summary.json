@@ -30,20 +30,20 @@
     "url": "https://prod.sicgesp.com.br/",
     "icon": "https://icons.duckduckgo.com/ip3/prod.sicgesp.com.br.ico",
     "slug": "sicgesp-novo",
-    "status": "down",
+    "status": "up",
     "uptime": "99.96%",
-    "uptimeDay": "98.38%",
-    "uptimeWeek": "99.77%",
-    "uptimeMonth": "99.95%",
+    "uptimeDay": "97.66%",
+    "uptimeWeek": "99.67%",
+    "uptimeMonth": "99.92%",
     "uptimeYear": "99.99%",
-    "time": 703,
-    "timeDay": 379,
-    "timeWeek": 504,
-    "timeMonth": 527,
+    "time": 704,
+    "timeDay": 426,
+    "timeWeek": 514,
+    "timeMonth": 530,
     "timeYear": 600,
     "dailyMinutesDown": {
       "2026-03-06": 34,
-      "2026-12-12": 23
+      "2026-12-12": 33
     }
   },
   {
@@ -159,7 +159,7 @@
     "uptime": "80.07%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "80.50%",
+    "uptimeMonth": "80.52%",
     "uptimeYear": "95.85%",
     "time": 539,
     "timeDay": 364,
