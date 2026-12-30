@@ -13,7 +13,7 @@
     "time": 121,
     "timeDay": 90,
     "timeWeek": 121,
-    "timeMonth": 118,
+    "timeMonth": 119,
     "timeYear": 123,
     "dailyMinutesDown": {
       "2026-03-19": 41,
@@ -40,7 +40,7 @@
     "time": 710,
     "timeDay": 455,
     "timeWeek": 2685,
-    "timeMonth": 1062,
+    "timeMonth": 1079,
     "timeYear": 652,
     "dailyMinutesDown": {
       "2026-03-06": 34,
@@ -62,7 +62,7 @@
     "time": 337,
     "timeDay": 208,
     "timeWeek": 324,
-    "timeMonth": 351,
+    "timeMonth": 356,
     "timeYear": 331,
     "dailyMinutesDown": {}
   },
@@ -80,7 +80,7 @@
     "time": 491,
     "timeDay": 318,
     "timeWeek": 520,
-    "timeMonth": 520,
+    "timeMonth": 526,
     "timeYear": 522,
     "dailyMinutesDown": {
       "2026-02-11": 180
@@ -100,7 +100,7 @@
     "time": 482,
     "timeDay": 319,
     "timeWeek": 419,
-    "timeMonth": 532,
+    "timeMonth": 540,
     "timeYear": 468,
     "dailyMinutesDown": {}
   },
@@ -118,7 +118,7 @@
     "time": 387,
     "timeDay": 223,
     "timeWeek": 320,
-    "timeMonth": 319,
+    "timeMonth": 324,
     "timeYear": 392,
     "dailyMinutesDown": {
       "2026-01-07": 64,
@@ -141,7 +141,7 @@
     "time": 713,
     "timeDay": 415,
     "timeWeek": 501,
-    "timeMonth": 660,
+    "timeMonth": 664,
     "timeYear": 707,
     "dailyMinutesDown": {
       "2026-03-25": 51,
@@ -155,17 +155,17 @@
     "url": "https://recasp.com.br/login/",
     "icon": "https://icons.duckduckgo.com/ip3/recasp.com.br.ico",
     "slug": "recasp-legado",
-    "status": "up",
-    "uptime": "80.51%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "status": "down",
+    "uptime": "80.52%",
+    "uptimeDay": "99.91%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "95.85%",
-    "time": 541,
-    "timeDay": 351,
-    "timeWeek": 435,
-    "timeMonth": 459,
-    "timeYear": 567,
+    "time": 581,
+    "timeDay": 10003,
+    "timeWeek": 2837,
+    "timeMonth": 1082,
+    "timeYear": 620,
     "dailyMinutesDown": {
       "2026-01-27": 17,
       "2026-03-19": 40,
@@ -185,7 +185,8 @@
       "2026-11-09": 1440,
       "2026-11-08": 1440,
       "2026-11-07": 1440,
-      "2026-11-06": 377
+      "2026-11-06": 377,
+      "2026-12-30": 1
     }
   },
   {
@@ -193,17 +194,17 @@
     "url": "https://recasp.segov.com.br/",
     "icon": "https://icons.duckduckgo.com/ip3/recasp.segov.com.br.ico",
     "slug": "recasp-prod",
-    "status": "up",
-    "uptime": "99.09%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "status": "down",
+    "uptime": "99.10%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.14%",
-    "time": 687,
-    "timeDay": 452,
-    "timeWeek": 438,
-    "timeMonth": 470,
-    "timeYear": 551,
+    "time": 686,
+    "timeDay": 302,
+    "timeWeek": 402,
+    "timeMonth": 463,
+    "timeYear": 550,
     "dailyMinutesDown": {
       "2026-01-27": 16,
       "2026-03-19": 39,
@@ -211,7 +212,8 @@
       "2026-10-21": 1096,
       "2026-10-20": 1440,
       "2026-10-19": 1440,
-      "2026-10-18": 430
+      "2026-10-18": 430,
+      "2026-12-30": 1
     }
   },
   {
@@ -228,7 +230,7 @@
     "time": 910,
     "timeDay": 740,
     "timeWeek": 813,
-    "timeMonth": 879,
+    "timeMonth": 880,
     "timeYear": 996,
     "dailyMinutesDown": {
       "2026-01-27": 15,
@@ -240,24 +242,25 @@
     "url": "https://dev-recasp.segov.com.br/",
     "icon": "https://icons.duckduckgo.com/ip3/dev-recasp.segov.com.br.ico",
     "slug": "recasp-dev",
-    "status": "up",
+    "status": "down",
     "uptime": "99.09%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.15%",
-    "time": 515,
-    "timeDay": 368,
-    "timeWeek": 417,
-    "timeMonth": 462,
-    "timeYear": 483,
+    "time": 514,
+    "timeDay": 255,
+    "timeWeek": 382,
+    "timeMonth": 454,
+    "timeYear": 482,
     "dailyMinutesDown": {
       "2026-03-19": 37,
       "2026-03-22": 41,
       "2026-10-21": 1096,
       "2026-10-20": 1440,
       "2026-10-19": 1440,
-      "2026-10-18": 429
+      "2026-10-18": 429,
+      "2026-12-30": 1
     }
   },
   {
@@ -274,7 +277,7 @@
     "time": 720,
     "timeDay": 435,
     "timeWeek": 2612,
-    "timeMonth": 1082,
+    "timeMonth": 1100,
     "timeYear": 595,
     "dailyMinutesDown": {
       "2026-04-20": 62,
@@ -296,7 +299,7 @@
     "time": 644,
     "timeDay": 446,
     "timeWeek": 3845,
-    "timeMonth": 1381,
+    "timeMonth": 1409,
     "timeYear": 600,
     "dailyMinutesDown": {
       "2026-12-12": 23,
@@ -317,7 +320,7 @@
     "time": 499,
     "timeDay": 198,
     "timeWeek": 412,
-    "timeMonth": 380,
+    "timeMonth": 384,
     "timeYear": 519,
     "dailyMinutesDown": {}
   },
@@ -335,7 +338,7 @@
     "time": 440,
     "timeDay": 168,
     "timeWeek": 481,
-    "timeMonth": 393,
+    "timeMonth": 392,
     "timeYear": 437,
     "dailyMinutesDown": {}
   },
@@ -353,7 +356,7 @@
     "time": 180,
     "timeDay": 74,
     "timeWeek": 180,
-    "timeMonth": 151,
+    "timeMonth": 152,
     "timeYear": 166,
     "dailyMinutesDown": {}
   }
